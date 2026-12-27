@@ -1,0 +1,28 @@
+SETRO STUDIO (by kgtono) - PROYEK ANDROID
+=========================================
+Isi: aplikasi Android (WebView) yang membungkus Setro Studio. Hasil ekspor
+disimpan langsung ke galeri HP (album Movies/Setro Studio).
+
+CARA MENDAPATKAN FILE .APK (gratis, lewat GitHub)
+-------------------------------------------------
+1. Buat akun di github.com, lalu buat repositori baru (New repository), misalnya "setro-studio".
+2. Ekstrak file zip ini di komputer, lalu unggah SEMUA isinya ke repositori:
+   Add file > Upload files, tarik semua file dan folder (termasuk folder "app").
+   Folder tersembunyi ".github" kadang tidak ikut terunggah. Kalau begitu:
+   Add file > Create new file, ketik nama:  .github/workflows/build.yml
+   lalu tempel isi file WORKFLOW-build.yml, dan klik Commit.
+3. Buka tab "Actions". Build berjalan otomatis (sekitar 3-6 menit).
+   Kalau tidak jalan sendiri: pilih "Build APK" > Run workflow.
+4. Setelah centang hijau, buka build tersebut, turun ke bagian "Artifacts",
+   unduh "SetroStudio-apk" (berupa zip berisi app-debug.apk).
+5. Pindahkan app-debug.apk ke HP, ketuk untuk memasang. Android akan meminta
+   izin "Pasang dari sumber tidak dikenal" untuk aplikasi yang Anda pakai membukanya.
+
+CATATAN
+-------
+- Proyek ini belum pernah dibangun atau diuji. Kalau build gagal, kirim teks
+  error dari tab Actions ke Claude supaya diperbaiki.
+- Butuh internet untuk memuat huruf (font) dari Google Fonts. Tanpa internet
+  tetap jalan memakai huruf bawaan HP.
+- Android 9 ke bawah akan meminta izin penyimpanan saat pertama dibuka.
+- Ekspor memakai render cepat (MP4) bila WebView HP mendukung, jika tidak mode real-time.
